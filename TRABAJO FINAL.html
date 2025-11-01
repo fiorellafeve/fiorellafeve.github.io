@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="description" content="Emprendimiento de accesorios de porcelana personalizados"/>
+       <meta name="author" content="Fiorella Ferro, Meier Sol y Cáceres Candela"/>
+       <meta name="keywords" content="porcelana, arte, personalizado, personajes, artesanal, hecho a mano, accesorios, charms, heiseiretro, figure colector">
+    <title>Cute Lab</title>
+   <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fffbbb;
+      color: #2c1010;
+      margin: 0;
+      padding: 0;
+      cursor: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/519428b1-ab9d-4778-b28e-7c79ff0290c0/dktklyy-7c9d2edf-af07-4f24-b40f-8f37a61c05f1.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81MTk0MjhiMS1hYjlkLTQ3NzgtYjI4ZS03Yzc5ZmYwMjkwYzAvZGt0a2x5eS03YzlkMmVkZi1hZjA3LTRmMjQtYjQwZi04ZjM3YTYxYzA1ZjEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.t2jo9j2x-QabgH1OKBalFrDIKbrg4EPGbFzHccZncGc"), auto;
+       Background-image: url("https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/519428b1-ab9d-4778-b28e-7c79ff0290c0/dktkp84-92988881-93aa-4c47-a49b-c2aae89d132e.png/v1/fill/w_894,h_894/10_sin_ttulo_2_20251101002024_by_fio_neko_dktkp84-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTI4MCIsInBhdGgiOiIvZi81MTk0MjhiMS1hYjlkLTQ3NzgtYjI4ZS03Yzc5ZmYwMjkwYzAvZGt0a3A4NC05Mjk4ODg4MS05M2FhLTRjNDctYTQ5Yi1jMmFhZTg5ZDEzMmUucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.qGN74T6-QtidEUXsiMK6L6iaQuIGud6duIJYWVto83s");
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+            background-position:right bottom;
+            background-size:200px;
+    }
+
+    header {
+      background-color: #ff18d1;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+
+    section {
+      background-color: rgb(159, 200, 255);
+      border-radius: 10px;
+      width: 90%;
+      max-width: 600px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    img {
+      width: 250px;
+      border-radius: 10px;
+    }
+
+    button {
+      background-color: #ff18d1;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ff84e2;
+    }
+
+ h2 {
+      color: #2c1010;
+    }
+
+
+  .razones {
+      background-color: rgb(159, 200, 255);
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      width: 90%;
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .razones h2 {
+      color: #2c1010;
+      margin-bottom: 15px;
+    }
+
+    .razones .motivos {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .motivo {
+      background-color: #ffc1f3;
+      border-left: 6px solid #ff18d1;
+      border-radius: 5px;
+      padding: 15px;
+      transition: transform 0.2s;
+    }
+
+    .motivo:hover {
+      transform: scale(1.02);
+    }
+
+    .motivo h3 {
+      margin-top: 0;
+      color: #ff18d1;
+    }
+
+ .pasos {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .paso {
+      background-color: #ffffff;
+      border-left: 6px solid #ffc933;
+      border-radius: 8px;
+      width: 90%;
+      max-width: 600px;
+      padding: 15px;
+      text-align: left;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .paso:hover {
+      transform: scale(1.02);
+    }
+
+    .paso h3 {
+      color: #ff18d1;
+      margin-bottom: 5px;
+    }
+
+    .paso p {
+      margin: 0;
+    }
+
+    footer {
+      background-color: #ff18d1;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>CUTE LAB</h1>
+    <p>Mostrá tu identidad</p>
+  </header>
+
+  <main>
+    <section>
+      <img src="https://i.pinimg.com/736x/9e/e8/bd/9ee8bdf37b52d9929139c7b4235a9620.jpg" alt="Logo Cute Lab">
+      <h2>$3.500 ARS</h2>
+      <p>
+        Esta taza mágica revela un diseño oculto cuando se llena con una bebida caliente.
+        Ideal para regalos o para disfrutar tu café de una manera divertida.
+      </p>
+       <a href="https://www.instagram.com/cute.lab.parana/"><button>Pedilo por mi Instagram</button></a>
+    </section>
+
+
+    <section class="razones">
+      <h2>¿Por qué elegirnos?</h2>
+
+      <div class="motivos">
+        <div class="motivo">
+          <h3>Resistentes al agua y al sol</h3>
+          <p>
+           Barniz especial que protegerá tu figura de ese café que se te derrama en tu escritorio.
+          </p>
+        </div>
+
+        <div class="motivo">
+          <h3>Diseño totalmente personalizable</h3>
+          <p>
+           Deja que tu idea cobre vida en una figura 3D
+          </p>
+        </div>
+
+       <div class="motivo">
+          <h3>Entregas gratis¡</h3>
+          <p>
+          De Lunes a Viernes a la tarde, en zona centro de la peatonal de Paraná y alrededores
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+
+     <section class="pasos">
+      <h2>¿No sabes cómo pedir tu producto?</h2>
+
+      <div class="paso">
+        <h3> Contactame por mi Instagram</h3>
+        <p>Mandame un mensajito¡</p>
+      </div>
+
+      <div class="paso">
+        <h3> Decime cuál es tu idea</h3>
+        <p>Mientras más referencias y descriptiva seas, mejor ♥ </p>
+      </div>
+
+      <div class="paso">
+        <h3> Coordinamos la entrega </h3>
+        <p>En pocos días, tu pedido va a estar listo para entregar ¿ya dije que tengo entregas gratis? </p>
+      </div>
+    </section>
+ 
+
+</main>
+
+  <footer>
+    <p>&copy; 2025 Cute Lab - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
